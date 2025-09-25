@@ -1,5 +1,7 @@
 # Metadata
 
+**Repository creation date: 06 April 2024**
+
 ## Solidity Metadata
 
 ### Simple smart-contract
